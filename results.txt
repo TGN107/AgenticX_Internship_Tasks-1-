@@ -1,0 +1,561 @@
+Models in order: ['recursive/flint-v1.1:free', 'google/gemma-4-26b-a4b-it:free', 'nvidia/nemotron-3.5-lightning:free', 'openrouter/free']
+
+######################################################################
+QUESTION 1 of 1: What causes tides on Earth?
+Step limit: 8
+######################################################################
+
+--- DECIDE: asking the model what to do next (steps used 0/8) ---
+LLM error: module 'tools' has no attribute 'TOOLS'
+
+------------------------------------------------------------
+RESEARCH DONE: 0 page(s) read, 0/8 steps used
+
+=== STAGE 5: no verified evidence ===
+
+Insufficient evidence to answer this question.
+Run started: 2026-12-22 14:07:34
+Saving log to: C:\Users\HP\OneDrive\Desktop\bootcamp_rag_langchain_agentic\tool_using_research_agent\results.txt
+Main models in order: ['recursive/flint-v1.1:free', 'google/gemma-4-26b-a4b-it:free', 'nvidia/nemotron-3.5-lightning:free', 'openrouter/free']
+Summary model: llama3.2 (local)
+
+######################################################################
+QUESTION 1 of 1: What causes tides on Earth?
+Step limit: 8
+######################################################################
+
+--- DECIDE: asking the model what to do next (steps used 0/8) ---
+  [answered by recursive/flint-v1.1:free]
+MODEL CHOSE TOOL: web_search {"query": "What causes tides on Earth"}
+
+[Step 1 of 8] running web_search
+=== STAGE 1: WEB SEARCH === query: What causes tides on Earth
+  1. Science Behind Tides: The Interplay of Moon, Sun, and Earth
+     https://mindthegraph.com/blog/science-behind-tides
+  2. Q: What are tides and what causes them?
+     https://www.ziprecruiter.com/e/tides-what-are-tides-and-what-causes-them
+  3. What Is the Difference between Tides and Waves? [Comprehensive Answer]
+     https://www.cgaa.org/article/what-is-the-difference-between-tides-and-waves
+  4. What causes the earth is have tides? - Answers
+     https://www.answers.com/arts-and-crafts/What_causes_the_earth_is_have_tides
+  5. What Causes Tides
+     https://www.youtube.com/watch?v=ryJbDtsj-xk
+
+--- DECIDE: asking the model what to do next (steps used 1/8) ---
+  [answered by recursive/flint-v1.1:free]
+MODEL CHOSE TOOL: web_search {"query": "causes of tides moon sun gravitational pull NOAA"}
+
+[Step 2 of 8] running web_search
+=== STAGE 1: WEB SEARCH === query: causes of tides moon sun gravitational pull NOAA
+  1. Tides | National Oceanic and Atmospheric Administration
+     https://www.noaa.gov/education/resource-collections/ocean-coasts/tides
+  2. Tides | National Oceanic and Atmospheric Administration
+     https://www.noaa.gov/jetstream/ocean/tides
+  3. What causes a king tide? How the moon affects coastal water levels
+     https://www.yahoo.com/news/science/articles/causes-king-tide-moon-affects-153725563.html
+  4. Tides and Water Levels: NOAA's National Ocean Service Education
+     https://oceanservice.noaa.gov/education/tutorial_tides/lessons/moon_made_me.html
+  5. Tides and Water Levels: NOAA's National Ocean Service Education
+     https://oceanservice.noaa.gov/education/tutorial_tides/lessons/ups_downs.html
+
+--- DECIDE: asking the model what to do next (steps used 2/8) ---
+  [answered by recursive/flint-v1.1:free]
+MODEL CHOSE TOOL: fetch_page {"url": "https://www.noaa.gov/education/resource-collections/ocean-coasts/tides"}
+
+[Step 3 of 8] running fetch_page
+!!! TOOL FAILED (fetch_page): The read operation timed out
+    The failure is recorded and the agent will try another source.
+
+--- DECIDE: asking the model what to do next (steps used 3/8) ---
+  [answered by recursive/flint-v1.1:free]
+MODEL CHOSE TOOL: fetch_page {"url": "https://www.noaa.gov/jetstream/ocean/tides"}
+
+[Step 4 of 8] running fetch_page
+!!! TOOL FAILED (fetch_page): The read operation timed out
+    The failure is recorded and the agent will try another source.
+
+--- DECIDE: asking the model what to do next (steps used 4/8) ---
+  [answered by recursive/flint-v1.1:free]
+MODEL CHOSE TOOL: fetch_page {"url": "https://oceanservice.noaa.gov/education/tutorial_tides/lessons/moon_made_me.html"}
+
+[Step 5 of 8] running fetch_page
+=== STAGE 2: FETCH PAGE === https://oceanservice.noaa.gov/education/tutorial_tides/lessons/moon_made_me.html
+  Extracted text (first 300 chars): S1: What effects do lunar cycles have on living organisms? https://oceanservice.noaa.gov/education/tutorial_tides/ - Tides and Water Levels Tutorial and Subject Review Two or three 45-minute periods, plus time outside of class for research and preparation Tide Tidal current Ebb Flood Spring tide Nea
+
+--- DECIDE: asking the model what to do next (steps used 5/8) ---
+  [answered by recursive/flint-v1.1:free]
+MODEL CHOSE TOOL: web_search {"query": "\"Tides are the periodic rising and falling\" gravitational forces sun moon"}
+
+[Step 6 of 8] running web_search
+=== STAGE 1: WEB SEARCH === query: "Tides are the periodic rising and falling" gravitational forces sun moon
+  1. Tides and Water Levels: NOAA's National Ocean Service Education
+     https://oceanservice.noaa.gov/education/tutorial_tides/lessons/moon_made_me.html
+  2. Instagram
+     https://www.instagram.com/reel/DZePYYKyr-Q
+  3. Tides and Water Levels: NOAA's National Ocean Service Education
+     https://oceanservice.noaa.gov/education/tutorial_tides/lessons/ups_downs.html
+  4. What Causes Ocean Tides and How the Moon Affects Them
+     https://www.physics.com.sg/what-causes-ocean-tides-and-how-the-moon-affects-them.htm
+  5. [FREE] Which phenomenon is caused by differences in the moon's and sun's gravitational pull on different sides of - brainly.com
+     https://brainly.com/question/57436041
+
+--- DECIDE: asking the model what to do next (steps used 6/8) ---
+  [answered by recursive/flint-v1.1:free]
+MODEL CHOSE TOOL: fetch_page {"url": "https://oceanservice.noaa.gov/education/tutorial_tides/lessons/ups_downs.html"}
+
+[Step 7 of 8] running fetch_page
+=== STAGE 2: FETCH PAGE === https://oceanservice.noaa.gov/education/tutorial_tides/lessons/ups_downs.html
+  Extracted text (first 300 chars): S2: https://oceanservice.noaa.gov/education/tutorial_tides/ - Tides and Water Levels Tutorial and Subject Review https://oceanexplorer.noaa.gov/edu/learning/10_tides/tides.html - NOAA Ocean Explorer Multimedia Discovery Mission https://www.noaa.gov/education/resource-collections/ocean-coasts/tides -
+
+--- DECIDE: asking the model what to do next (steps used 7/8) ---
+  [answered by recursive/flint-v1.1:free]
+MODEL CHOSE TOOL: web_search {"query": "\"gravitational forces of the sun and moon\" tides cause"}
+
+[Step 8 of 8] running web_search
+=== STAGE 1: WEB SEARCH === query: "gravitational forces of the sun and moon" tides cause
+  1. Tides | National Oceanic and Atmospheric Administration
+     http://www.noaa.gov/resource-collections/tides
+  2. Tides - NASA Science
+     https://science.nasa.gov/moon/tides
+  3. Tide | Definition, Causes, Types, & Facts | Britannica
+     https://www.britannica.com/science/tide
+  4. What Causes Tides?
+     https://outforia.com/what-causes-tides
+  5. How the Sun and Moon Affect Ocean Tides | WorldTides
+     https://www.worldtides.info/articles/tide-and-seek
+
+--- DECIDE: asking the model what to do next (steps used 8/8) ---
+  [answered by recursive/flint-v1.1:free]
+MODEL CHOSE TOOL: fetch_page {"url": "https://science.nasa.gov/moon/tides"}
+
+------------------------------------------------------------
+RESEARCH DONE: 2 page(s) read, 8/8 steps used
+(the step limit was reached)
+
+=== STAGE 3: EXTRACT QUOTES from S1 ===
+  Page: https://oceanservice.noaa.gov/education/tutorial_tides/lessons/moon_made_me.html
+  [answered by recursive/flint-v1.1:free]
+=== STAGE 4: VERIFY QUOTES for S1 (checked against the page) ===
+   KEEP (found on page) - Tides are the periodic rising and falling of ocean waters caused by the gravitational forces of the 
+   KEEP (found on page) - For a simple explanation of tides, it is sufficient to consider only the effects of the moon (the ma
+   KEEP (found on page) - Ocean waters on the closer side of the Earth will experience a greater gravitational pull from the m
+=== STAGE 5: SUMMARIZE S1 from its verified quotes ===
+  [summary written by llama3.2, running locally]
+  Summary: Tides on Earth are caused by the gravitational forces of the sun and moon, with the moon's effect being about twice that of the sun due to its closer proximity to the Earth. The gravitational pull on ocean waters varies inversely as the cube of the distance from the moon, resulting in greater forces on the closer side of the Earth.
+
+=== STAGE 3: EXTRACT QUOTES from S2 ===
+  Page: https://oceanservice.noaa.gov/education/tutorial_tides/lessons/ups_downs.html
+  [answered by recursive/flint-v1.1:free]
+=== STAGE 4: VERIFY QUOTES for S2 (checked against the page) ===
+   DROP (too short or repeated) - Tides are the periodic rising and falling of ocean waters caused by the gravitational forces of the 
+   KEEP (found on page) - The sun also exerts a gravitational force on ocean waters.
+   KEEP (found on page) - The magnitude of tides is also affected by the actual distances between the sun, moon, and Earth: Gr
+=== STAGE 5: SUMMARIZE S2 from its verified quotes ===
+  [summary written by llama3.2, running locally]
+  Summary: The sun and moon exert gravitational forces on ocean waters, causing tides. The magnitude of tides is affected by the actual distances between the sun, moon, and Earth, particularly when the Earth is closest to the sun or moon.
+
+=== STAGE 6: WRITE ANSWER FROM VERIFIED QUOTES ===
+  [answered by recursive/flint-v1.1:free]
+  Citation check passed: every line cites a verified source
+
+=== STAGE 7: FINAL OUTPUT ===
+
+Question: What causes tides on Earth?
+
+ANSWER (written only from the verified quotes below):
+Tides are the periodic rising and falling of ocean waters. [S1]
+Tides are caused by the gravitational forces of the sun and moon. [S1]
+The moon's effect is about twice that of the sun because the moon is closer to the Earth. [S1]
+Ocean waters on the closer side of the Earth experience a greater gravitational pull from the moon than waters on the opposite side. [S1]
+The sun also exerts a gravitational force on ocean waters. [S2]
+
+SOURCES AND EVIDENCE:
+[S1] https://oceanservice.noaa.gov/education/tutorial_tides/lessons/moon_made_me.html
+Summary (llama3.2, from the verified quotes only): Tides on Earth are caused by the gravitational forces of the sun and moon, with the moon's effect being about twice that of the sun due to its closer proximity to the Earth. The gravitational pull on ocean waters varies inversely as the cube of the distance from the moon, resulting in greater forces on the closer side of the Earth.
+- "Tides are the periodic rising and falling of ocean waters caused by the gravitational forces of the sun and moon." [S1]
+- "For a simple explanation of tides, it is sufficient to consider only the effects of the moon (the magnitude of the moon's effect is about twice that of the sun, since the moon is closer to the Earth)." [S1]
+- "Ocean waters on the closer side of the Earth will experience a greater gravitational pull from the moon than waters on the opposite side of the earth (tide-generating forces vary inversely as the cube of the distance from the tide-generating object)." [S1]
+
+[S2] https://oceanservice.noaa.gov/education/tutorial_tides/lessons/ups_downs.html
+Summary (llama3.2, from the verified quotes only): The sun and moon exert gravitational forces on ocean waters, causing tides. The magnitude of tides is affected by the actual distances between the sun, moon, and Earth, particularly when the Earth is closest to the sun or moon.
+- "The sun also exerts a gravitational force on ocean waters." [S2]
+- "The magnitude of tides is also affected by the actual distances between the sun, moon, and Earth: Gravitational attraction is increased when the Earth is closest to the sun (perihelion) or moon (perigee)." [S2]
+
+(question 1 took 573s)
+
+ALL QUESTIONS DONE
+Run started: 2026-12-22 14:28:45
+Saving log to: C:\Users\HP\OneDrive\Desktop\bootcamp_rag_langchain_agentic\tool_using_research_agent\results.txt
+Main models in order: ['recursive/flint-v1.1:free', 'google/gemma-4-26b-a4b-it:free', 'nvidia/nemotron-3.5-lightning:free', 'openrouter/free']
+Summary model: llama3.2 (local)
+
+######################################################################
+QUESTION 1 of 1: What is the difference between saturated and unsaturated fats?
+Step limit: 8
+######################################################################
+
+--- DECIDE: asking the model what to do next (steps used 0/8) ---
+  [answered by recursive/flint-v1.1:free]
+MODEL CHOSE TOOL: web_search {"query": "difference between saturated and unsaturated fats"}
+
+[Step 1 of 8] running web_search
+=== STAGE 1: WEB SEARCH === query: difference between saturated and unsaturated fats
+  1. Difference Between Saturated and Unsaturated Fat: Sources, Use & Difference
+     https://www.manipalcigna.com/difference-between/difference-between-saturated-and-unsaturated-fat
+  2. What Is the Difference between a Triglyceride and a Phospholipid?
+     https://www.cgaa.org/article/which-of-these-is-not-a-lipid
+  3. What is the difference between saturated and unsaturated?
+     https://www.quora.com/What-is-the-difference-between-saturated-and-unsaturated
+  4. Difference between Saturated and Unsaturated Fats - biomadam
+     https://www.biomadam.com/saturated-vs-unsaturated-fats
+  5. Difference Between Saturated and Unsaturated Fatty Acids (with Comparison Chart and Similarities) - Bio Differences
+     https://biodifferences.com/difference-between-saturated-and-unsaturated-fatty-acids.html
+
+--- DECIDE: asking the model what to do next (steps used 1/8) ---
+  [answered by recursive/flint-v1.1:free]
+MODEL CHOSE TOOL: web_search {"query": "Wikipedia saturated fat unsaturated fat difference"}
+
+[Step 2 of 8] running web_search
+=== STAGE 1: WEB SEARCH === query: Wikipedia saturated fat unsaturated fat difference
+  1. Unsaturated fat
+     https://simple.wikipedia.org/wiki/Unsaturated_fat
+  2. Saturated Fats vs. Unsaturated Fats: What’s the Difference?
+     https://www.difference.wiki/saturated-fats-vs-unsaturated-fats
+  3. Difference Between Unsaturated and Saturated Fats | Difference Between | Unsaturated vs Saturated Fats
+     https://www.differencebetween.net/science/health/difference-between-unsaturated-and-saturated-fats
+  4. Difference Between Saturated and Unsaturated Fat: Sources, Use & Difference
+     https://www.manipalcigna.com/difference-between/difference-between-saturated-and-unsaturated-fat
+  5. ▷ The 5 differences between saturated and unsaturated fats (explained) | 【 2026 】
+     https://enorcerna.com/wiki/nutrition/the-5-differences-between-saturated-and-unsaturated-fats-explained
+
+--- DECIDE: asking the model what to do next (steps used 2/8) ---
+  [answered by recursive/flint-v1.1:free]
+MODEL CHOSE TOOL: web_search {"query": "en.wikipedia.org Saturated fat unsaturated fat"}
+
+[Step 3 of 8] running web_search
+=== STAGE 1: WEB SEARCH === query: en.wikipedia.org Saturated fat unsaturated fat
+  1. Saturated fat - Wikipedia
+     https://en.wikipedia.org/wiki/Health_effects_of_saturated_fat
+  2. Unsaturated fat - Wikipedia
+     http://en.wikipedia.org/w/index.php?title=Unsaturated_fat&oldid=80580597
+  3. Saturated fat - Wikipedia
+     https://en.wikipedia.org/w/index.php?title=Saturated_fat&oldid=1353030683
+  4. Unsaturated fat
+     https://en.wikipedia.org/wiki/Unsaturated_fat
+  5. Unsaturated fat - Wikipedia
+     https://en.wikipedia.org/wiki/Unsaturated_fats
+
+--- DECIDE: asking the model what to do next (steps used 3/8) ---
+  [answered by recursive/flint-v1.1:free]
+MODEL CHOSE TOOL: web_search {"query": "\"Saturated fat\" \"Wikipedia\" \"saturated fat\" page"}
+
+[Step 4 of 8] running web_search
+=== STAGE 1: WEB SEARCH === query: "Saturated fat" "Wikipedia" "saturated fat" page
+  1. Saturated fat - Wikipedia
+     https://en.wiktionary.org/wiki/w:saturated%20fat
+  2. Saturated fat - Wikipedia
+     https://en.wikipedia.org/wiki/Saturated_fat_and_cardiovascular_disease
+  3. Saturated fat - Wikipedia
+     https://en.wikipedia.org/w/index.php?title=Saturated_fat&oldid=1353030683
+  4. Saturated fat
+     https://simple.wikipedia.org/wiki/Saturated_fat
+  5. Saturated fat ::: Open WIKI
+     https://owiki.org/wiki/Saturated_fats
+
+--- DECIDE: asking the model what to do next (steps used 4/8) ---
+  [answered by recursive/flint-v1.1:free]
+MODEL CHOSE TOOL: fetch_page {"url": "https://en.wikipedia.org/wiki/Unsaturated_fat"}
+
+[Step 5 of 8] running fetch_page
+!!! TOOL FAILED (fetch_page): Client error '403 Forbidden' for url 'https://en.wikipedia.org/wiki/Unsaturated_fat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+    The failure is recorded and the agent will try another source.
+
+--- DECIDE: asking the model what to do next (steps used 5/8) ---
+  [answered by recursive/flint-v1.1:free]
+MODEL CHOSE TOOL: web_search {"query": "saturated fat unsaturated fat definition one fatty acid no double bonds many double bonds"}
+
+[Step 6 of 8] running web_search
+=== STAGE 1: WEB SEARCH === query: saturated fat unsaturated fat definition one fatty acid no double bonds many double bonds
+  1. Saturated fat Free Essays | Studymode
+     https://studymode.com/subjects/saturated-fat-page1.html
+  2. Difference Between Saturated and Unsaturated Fatty Acids (with Comparison Chart and Similarities) - Bio Differences
+     https://biodifferences.com/difference-between-saturated-and-unsaturated-fatty-acids.html
+  3. [FREE] Saturated fats:
+
+A. Contain no double bonds in their fatty acid tails.
+B. Are liquid at room - brainly.com
+     https://brainly.com/question/42931238
+  4. Unsaturated fat - WikiMD's Wellness Encyclopedia
+     https://wikimd.com/wiki/Unsaturated_fats
+  5. Unsaturated_fat
+     https://www.chemeurope.com/en/encyclopedia/Unsaturated_fat.html
+
+--- DECIDE: asking the model what to do next (steps used 6/8) ---
+  [answered by recursive/flint-v1.1:free]
+MODEL CHOSE TOOL: web_search {"query": "NHS saturated fat unsaturated fat difference"}
+
+[Step 7 of 8] running web_search
+=== STAGE 1: WEB SEARCH === query: NHS saturated fat unsaturated fat difference
+  1. Nutritional News: Saturated vs Unsaturated Fat, What the Evidence Says – Sun & Seed
+     https://sunandseed.com/blogs/recipes/nutritional-news-saturated-vs-unsaturated-fat-swapping
+  2. Dietetic Department
+     https://www.mkuh.nhs.uk/document/understanding-food-labels
+  3. Saturated Vs Unsaturated Fat: Key Differences And Health Effects
+     https://drgooddeed.com/blog/nutrition-diet/saturated-vs-unsaturated-fat
+  4. Saturated vs. Unsaturated Fats: How Do They Affect Your Health? - GoodRx
+     https://www.goodrx.com/well-being/diet-nutrition/saturated-vs-unsaturated-fat
+  5. Saturated Vs. Unsaturated: Fats, Explained | The Well by Northwell
+     https://thewell.northwell.edu/healty-living-fitness/saturated-vs-unsaturated-fats
+
+--- DECIDE: asking the model what to do next (steps used 7/8) ---
+  [answered by recursive/flint-v1.1:free]
+MODEL CHOSE TOOL: fetch_page {"url": "https://thewell.northwell.edu/healty-living-fitness/saturated-vs-unsaturated-fats"}
+
+[Step 8 of 8] running fetch_page
+!!! TOOL FAILED (fetch_page): Client error '403 Forbidden' for url 'https://thewell.northwell.edu/healty-living-fitness/saturated-vs-unsaturated-fats'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+    The failure is recorded and the agent will try another source.
+
+--- DECIDE: asking the model what to do next (steps used 8/8) ---
+  [answered by recursive/flint-v1.1:free]
+MODEL CHOSE TOOL: fetch_page {"url": "https://www.biomadam.com/saturated-vs-unsaturated-fats"}
+
+------------------------------------------------------------
+RESEARCH DONE: 0 page(s) read, 8/8 steps used
+(the step limit was reached)
+
+=== STAGE 6: no verified evidence ===
+
+Insufficient evidence to answer this question.
+
+(question 1 took 111s)
+
+ALL QUESTIONS DONE
+Run started: 2026-12-22 14:34:52
+Saving log to: C:\Users\HP\OneDrive\Desktop\bootcamp_rag_langchain_agentic\tool_using_research_agent\results.txt
+Main models in order: ['recursive/flint-v1.1:free', 'google/gemma-4-26b-a4b-it:free', 'nvidia/nemotron-3.5-lightning:free', 'openrouter/free']
+Summary model: llama3.2 (local)
+
+######################################################################
+QUESTION 1 of 1: How do children acquire their first language?
+Step limit: 8
+######################################################################
+
+--- DECIDE: asking the model what to do next (steps used 0/8) ---
+  [answered by recursive/flint-v1.1:free]
+MODEL CHOSE TOOL: web_search {"query": "how children acquire their first language"}
+
+[Step 1 of 8] running web_search
+=== STAGE 1: WEB SEARCH === query: how children acquire their first language
+  1. https://www.quora.com/How-does-a-child-acquire-his-first-language
+     https://www.quora.com/How-does-a-child-acquire-his-first-language
+  2. Petra Ebere Kris on Facebook: "Children learn by imitation Did you ever wonder how babies acquire their first language? There are s…"
+     https://www.facebook.com/photo.php?fbid=9344845685614657&set=gm.1406626853691356&type=3
+  3. https://systems.uomisan.edu.iq/projects/uploads/files/6plfnzi10ktwye3.pdf
+     https://systems.uomisan.edu.iq/projects/uploads/files/6plfnzi10ktwye3.pdf
+  4. First Language Acquisition |
+     https://carollaguirre.wordpress.com/2013/11/24/first-language-acquisition
+  5. A Parent's Guide - eduskills.plus
+     https://eduskills.plus/grfs/guidelines/print?hl=en
+
+--- DECIDE: asking the model what to do next (steps used 1/8) ---
+  [answered by recursive/flint-v1.1:free]
+MODEL CHOSE TOOL: web_search {"query": "first language acquisition theories children learn language"}
+
+[Step 2 of 8] running web_search
+=== STAGE 1: WEB SEARCH === query: first language acquisition theories children learn language
+  1. A Review on Brain Mechanisms for Language Acquisition and Comprehension
+     https://arxiv.org/pdf/2005.05403
+  2. Theories of first language acquisition | Intro to Linguistics Class Notes | Fiveable
+     https://library.fiveable.me/introduction-linguistics/unit-8/theories-language-acquisition/study-guide/VUJLdpmyA0ZJqt9z
+  3. First Language Acquisition Overview | PDF | Language Acquisition | Learning
+     https://www.scribd.com/presentation/660657477/First-Language-Acquisition
+  4. First Language Acquisition (L1): Stages and Processes - English with Noel
+     https://englishwithnoel.com/language-acquisition-and-learning/first-language-acquisition-l1-stages-and-processes
+  5. First Language Acquisition |
+     https://carollaguirre.wordpress.com/2013/11/24/first-language-acquisition
+
+--- DECIDE: asking the model what to do next (steps used 2/8) ---
+  [answered by recursive/flint-v1.1:free]
+MODEL CHOSE TOOL: web_search {"query": "First Language Acquisition Wikipedia children"}
+
+[Step 3 of 8] running web_search
+=== STAGE 1: WEB SEARCH === query: First Language Acquisition Wikipedia children
+  1. Language acquisition - Wikipedia
+     https://en.wikipedia.org/w/index.php?title=Language_acquisition&mobileaction=toggle_view_mobile
+  2. First Language Acquisition: How Children Learn to Understand and Speak | Psychology by Bogdanova
+     https://psychologybybogdanova.com/publications/first-language-acquisition-how-children-learn-to-understand-and-speak
+  3. Language acquisition - Wikipedia
+     https://en.wikipedia.org/wiki/First_language_acquisition
+  4. First language - Wikipedia
+     https://en.wikipedia.org/wiki/native_language
+  5. Language acquisition - Wikipedia
+     https://static.hlt.bme.hu/semantics/external/pages/transzform%C3%A1ci%C3%B3s_nyelvtan/en.wikipedia.org/wiki/Language_acquisition.html
+
+--- DECIDE: asking the model what to do next (steps used 3/8) ---
+  [answered by recursive/flint-v1.1:free]
+MODEL CHOSE TOOL: fetch_page {"url": "https://en.wikipedia.org/wiki/First_language_acquisition"}
+
+[Step 4 of 8] running fetch_page
+!!! TOOL FAILED (fetch_page): Client error '403 Forbidden' for url 'https://en.wikipedia.org/wiki/First_language_acquisition'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+    The failure is recorded and the agent will try another source.
+
+--- DECIDE: asking the model what to do next (steps used 4/8) ---
+  [answered by recursive/flint-v1.1:free]
+MODEL CHOSE TOOL: web_search {"query": "\"First language acquisition\" \"stages\" \"processes\" children"}
+
+[Step 5 of 8] running web_search
+=== STAGE 1: WEB SEARCH === query: "First language acquisition" "stages" "processes" children
+  1. First Language Acquisition (L1): Stages and Processes - English with Noel
+     https://englishwithnoel.com/language-acquisition-and-learning/first-language-acquisition-l1-stages-and-processes
+  2. Stages of First Language Acquisition | PDF | Language Acquisition | Morphology (Linguistics)
+     https://www.scribd.com/document/92478349/Stages-of-First-Lang-Acquisition
+  3. What are the general characteristics of first language acquisition? - Quora
+     https://www.quora.com/What-are-the-general-characteristics-of-first-language-acquisition
+  4. The Psychology Behind Language Acquisition: Understanding the Process - Listen-Hard
+     https://listen-hard.com/developmental-and-educational-psychology/language-acquisition-psychology-process
+  5. Notes for M.A English Literature & Linguistics. | Absolutely! First language acquisition is a fascinating process where infants and toddlers | Facebook
+     https://www.facebook.com/groups/723139764731980/posts/2156972921348650
+
+--- DECIDE: asking the model what to do next (steps used 5/8) ---
+  [answered by recursive/flint-v1.1:free]
+MODEL CHOSE TOOL: web_search {"query": "first language acquisition children learn to speak research university"}
+
+[Step 6 of 8] running web_search
+!!! TOOL FAILED (web_search): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+    The failure is recorded and the agent will try another source.
+
+--- DECIDE: asking the model what to do next (steps used 6/8) ---
+  [answered by recursive/flint-v1.1:free]
+MODEL CHOSE TOOL: web_search {"query": "first language acquisition children speak"}
+
+[Step 7 of 8] running web_search
+=== STAGE 1: WEB SEARCH === query: first language acquisition children speak
+  1. First Language Acquisition (L1): Stages and Processes - English with Noel
+     https://englishwithnoel.com/language-acquisition-and-learning/first-language-acquisition-l1-stages-and-processes
+  2. What are the general characteristics of first language acquisition? - Quora
+     https://www.quora.com/What-are-the-general-characteristics-of-first-language-acquisition
+  3. First language acquisition | PPTX
+     https://www.slideshare.net/slideshow/first-language-acquisition-62215199/62215199
+  4. Language Learning & Language Acquisition
+     http://www.broward.k12.fl.us/bvu/ESOL/CAT-I_Applied_Linguistics/html/wk2_p5b.html
+  5. First Language Acquisition |
+     https://carollaguirre.wordpress.com/2013/11/24/first-language-acquisition
+
+--- DECIDE: asking the model what to do next (steps used 7/8) ---
+  [answered by recursive/flint-v1.1:free]
+MODEL CHOSE TOOL: fetch_page {"url": "https://static.hlt.bme.hu/semantics/external/pages/transzform%C3%A1ci%C3%B3s_nyelvtan/en.wikipedia.org/wiki/Language_acquisition.html"}
+
+[Step 8 of 8] running fetch_page
+=== STAGE 2: FETCH PAGE === https://static.hlt.bme.hu/semantics/external/pages/transzform%C3%A1ci%C3%B3s_nyelvtan/en.wikipedia.org/wiki/Language_acquisition.html
+  Extracted text (first 300 chars): S1: Language acquisition is the process by which humans acquire the capacity to perceive and comprehend language , as well as to produce and use words and sentences to communicate. Language acquisition is one of the quintessential human traits, [1] because non-humans do not communicate by using lang
+
+--- DECIDE: asking the model what to do next (steps used 8/8) ---
+  [answered by recursive/flint-v1.1:free]
+MODEL CHOSE TOOL: web_search {"query": "static.hlt.bme.hu \"First language acquisition\" \"Language acquisition\""}
+
+------------------------------------------------------------
+RESEARCH DONE: 1 page(s) read, 8/8 steps used
+(the step limit was reached)
+
+=== STAGE 3: EXTRACT QUOTES from S1 ===
+  Page: https://static.hlt.bme.hu/semantics/external/pages/transzform%C3%A1ci%C3%B3s_nyelvtan/en.wikipedia.org/wiki/Language_acquisition.html
+  [answered by recursive/flint-v1.1:free]
+=== STAGE 4: VERIFY QUOTES for S1 (checked against the page) ===
+   KEEP (found on page) - Language acquisition usually refers to first-language acquisition , which studies infants' acquisiti
+   KEEP (found on page) - Furthermore, there are actually two main guiding principles in first-language acquisition, that is, 
+   KEEP (found on page) - The capacity to successfully use language requires one to acquire a range of tools including phonolo
+=== STAGE 5: SUMMARIZE S1 from its verified quotes ===
+  [summary written by llama3.2, running locally]
+  Summary: Children acquire their first language by following two main guiding principles: speech perception always precedes speech production, and the language system is built up one step at a time, starting with the distinction between individual phonemes.
+
+=== STAGE 6: WRITE ANSWER FROM VERIFIED QUOTES ===
+  [answered by recursive/flint-v1.1:free]
+  Citation check passed: every line cites a verified source
+
+=== STAGE 7: FINAL OUTPUT ===
+
+Question: How do children acquire their first language?
+
+ANSWER (written only from the verified quotes below):
+Language acquisition usually refers to first-language acquisition. [S1]
+First-language acquisition studies infants' acquisition of their native language. [S1]
+Speech perception always precedes speech production. [S1]
+The gradually evolving system by which a child learns a language is built up one step at a time. [S1]
+It begins with the distinction between individual phonemes. [S1]
+The capacity to successfully use language requires one to acquire a range of tools including phonology, morphology, syntax, semantics, and an extensive vocabulary. [S1]
+
+SOURCES AND EVIDENCE:
+[S1] https://static.hlt.bme.hu/semantics/external/pages/transzform%C3%A1ci%C3%B3s_nyelvtan/en.wikipedia.org/wiki/Language_acquisition.html
+Summary (llama3.2, from the verified quotes only): Children acquire their first language by following two main guiding principles: speech perception always precedes speech production, and the language system is built up one step at a time, starting with the distinction between individual phonemes.
+- "Language acquisition usually refers to first-language acquisition , which studies infants' acquisition of their native language , whether that be spoken language or signed language as a result of prelingual deafness ." [S1]
+- "Furthermore, there are actually two main guiding principles in first-language acquisition, that is, speech perception always precedes speech production and the gradually evolving system by which a child learns a language is built up one step at a time, beginning with the distinction between individual phonemes ." [S1]
+- "The capacity to successfully use language requires one to acquire a range of tools including phonology , morphology , syntax , semantics , and an extensive vocabulary ." [S1]
+
+(question 1 took 575s)
+
+ALL QUESTIONS DONE
+Run started: 2026-12-22 15:51:25
+Saving log to: C:\Users\HP\OneDrive\Desktop\bootcamp_rag_langchain_agentic\tool_using_research_agent\results.txt
+Main models in order: ['recursive/flint-v1.1:free', 'google/gemma-4-26b-a4b-it:free', 'nvidia/nemotron-3.5-lightning:free', 'openrouter/free']
+Summary model: llama3.2 (local)
+
+######################################################################
+QUESTION 1 of 1: What are the limitations of RAG
+Step limit: 8
+######################################################################
+
+--- DECIDE: asking the model what to do next (steps used 0/8) ---
+  (recursive/flint-v1.1:free busy, waiting 10s)
+  (recursive/flint-v1.1:free failed: Error code: 429 - Rate limit exceeded: free-models-per-day. Add 10 credits to un, trying next model)
+  (google/gemma-4-26b-a4b-it:free busy, waiting 10s)
+  (google/gemma-4-26b-a4b-it:free failed: Error code: 429 - Rate limit exceeded: free-models-per-day. Add 10 credits to un, trying next model)
+  (nvidia/nemotron-3.5-lightning:free busy, waiting 10s)
+  (nvidia/nemotron-3.5-lightning:free failed: Error code: 429 - Rate limit exceeded: free-models-per-day. Add 10 credits to un, trying next model)
+  (openrouter/free busy, waiting 10s)
+  (openrouter/free failed: Error code: 429 - Rate limit exceeded: free-models-per-day. Add 10 credits to un, trying next model)
+LLM error: Error code: 429 - Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit
+
+------------------------------------------------------------
+RESEARCH DONE: 0 page(s) read, 0/8 steps used
+
+=== STAGE 6: no verified evidence ===
+
+Insufficient evidence to answer this question.
+
+(question 1 took 54s)
+
+ALL QUESTIONS DONE
+Run started: 2026-12-22 15:53:31
+Saving log to: C:\Users\HP\OneDrive\Desktop\bootcamp_rag_langchain_agentic\tool_using_research_agent\results.txt
+Main models in order: ['recursive/flint-v1.1:free', 'google/gemma-4-26b-a4b-it:free', 'nvidia/nemotron-3.5-lightning:free', 'openrouter/free']
+Summary model: llama3.2 (local)
+
+######################################################################
+QUESTION 1 of 1: What are the limitations of RAG
+Step limit: 8
+######################################################################
+
+--- DECIDE: asking the model what to do next (steps used 0/8) ---
+  (recursive/flint-v1.1:free busy, waiting 10s)
+  (recursive/flint-v1.1:free failed: Error code: 429 - Rate limit exceeded: free-models-per-day. Add 10 credits to un, trying next model)
+  (google/gemma-4-26b-a4b-it:free busy, waiting 10s)
+  (google/gemma-4-26b-a4b-it:free failed: Error code: 429 - Rate limit exceeded: free-models-per-day. Add 10 credits to un, trying next model)
+  (nvidia/nemotron-3.5-lightning:free busy, waiting 10s)
+  (nvidia/nemotron-3.5-lightning:free failed: Error code: 429 - Rate limit exceeded: free-models-per-day. Add 10 credits to un, trying next model)
+  (openrouter/free busy, waiting 10s)
+  (openrouter/free failed: Error code: 429 - Rate limit exceeded: free-models-per-day. Add 10 credits to un, trying next model)
+LLM error: Error code: 429 - Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit
+
+------------------------------------------------------------
+RESEARCH DONE: 0 page(s) read, 0/8 steps used
+
+=== STAGE 6: no verified evidence ===
+
+Insufficient evidence to answer this question.
+
+(question 1 took 54s)
+
+ALL QUESTIONS DONE

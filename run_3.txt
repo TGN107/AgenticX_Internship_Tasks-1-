@@ -1,0 +1,228 @@
+Run started: 2026-12-22 15:58:10
+Saving log to: C:\Users\HP\OneDrive\Desktop\bootcamp_rag_langchain_agentic\tool_using_research_agent\run_3.txt
+Main models in order: ['llama3.2']
+Summary model: llama3.2 (local)
+
+######################################################################
+QUESTION 1 of 1: Compare classical physics with quantum physics
+Step limit: 3
+######################################################################
+
+--- DECIDE: asking the model what to do next (steps used 0/3) ---
+  [answered by llama3.2]
+MODEL CHOSE TOOL: web_search {"query":"classical physics vs quantum physics"}
+
+[Step 1 of 3] running web_search
+=== STAGE 1: WEB SEARCH === query: classical physics vs quantum physics
+  1. Classical vs. Quantum - What's the Difference? | This vs. That
+     https://thisvsthat.io/classical-vs-quantum
+  2. Classical Physics vs. Quantum Physics - What's the Difference? | This vs. That
+     https://thisvsthat.io/classical-physics-vs-quantum-physics
+  3. Key Differences Between Physics Vs Quantum Physics | The Lifesciences Magazine
+     https://thelifesciencesmagazine.com/physics-vs-quantum-physics
+  4. Quantum Physics vs. Classical Physics: What Is the Difference?
+     https://www.sciencenewstoday.org/quantum-physics-vs-classical-physics-what-is-the-difference
+  5. 7 Differences Between Quantum Physics and Classical Physics - 33Science
+     https://33science.com/2025/11/05/differences-between-quantum-physics-and-classical-physics
+
+--- DECIDE: asking the model what to do next (steps used 1/3) ---
+  [answered by llama3.2]
+MODEL CHOSE TOOL: fetch_page {"url":"https://thelifesciencesmagazine.com/physics-vs-quantum-physics"}
+
+[Step 2 of 3] running fetch_page
+=== STAGE 2: FETCH PAGE === https://thelifesciencesmagazine.com/physics-vs-quantum-physics
+  Extracted text (first 300 chars): S1: One of the fascinating branches of science that is known for explaining the nature of the universe has changed drastically over time. It can describe everything starting from the mobility of planets along with the behavior of subatomic particles, and that branch is called physics. With time, the
+
+--- DECIDE: asking the model what to do next (steps used 2/3) ---
+  [answered by llama3.2]
+MODEL CHOSE TOOL: fetch_page {"url":"https://www.sciencenewstoday.org/quantum-physics-vs-classical-physics-what-is-the-difference"}
+
+[Step 3 of 3] running fetch_page
+=== STAGE 2: FETCH PAGE === https://www.sciencenewstoday.org/quantum-physics-vs-classical-physics-what-is-the-difference
+  Extracted text (first 300 chars): S2: Quantum physics and classical physics are two major frameworks for understanding how the universe works. Classical physics describes the motion of everyday objects, such as cars, baseballs, planets, and bridges. Quantum physics explains the behavior of matter and energy at extremely small scales
+
+--- DECIDE: asking the model what to do next (steps used 3/3) ---
+  [answered by llama3.2]
+MODEL CHOSE: stop calling tools
+Model notes (unverified): That's enough reading. I will now write the final answer based on the pages I have read. 
+
+Classical physics and quantum physics are two fundamental frameworks for understanding the universe. Classical physics describes the motion of everyday objects and explains physical quantities as continuous, w
+
+------------------------------------------------------------
+RESEARCH DONE: 2 page(s) read, 3/3 steps used
+(the step limit was reached)
+
+=== STAGE 3: EXTRACT QUOTES from S1 ===
+  Page: https://thelifesciencesmagazine.com/physics-vs-quantum-physics
+  [answered by llama3.2]
+=== STAGE 4: VERIFY QUOTES for S1 (checked against the page) ===
+   KEEP (found on page) - Quantum physics, or quantum mechanics, is the branch of physics that describes the strange and unpre
+   KEEP (found on page) - These differences illustrate why Physics vs Quantum Physics is an important discussion in modern sci
+   KEEP (found on page) - By the mid-20th century, quantum physics had emerged as the most accurate way to describe atomic and
+=== STAGE 5: SUMMARIZE S1 from its verified quotes ===
+  [summary written by llama3.2, running locally]
+  Summary: Classical physics and quantum physics differ in their ability to describe the behavior of particles at the atomic and subatomic levels, with quantum physics emerging as the most accurate way to describe these behaviors by the mid-20th century.
+
+=== STAGE 3: EXTRACT QUOTES from S2 ===
+  Page: https://www.sciencenewstoday.org/quantum-physics-vs-classical-physics-what-is-the-difference
+  [answered by llama3.2]
+=== STAGE 4: VERIFY QUOTES for S2 (checked against the page) ===
+   KEEP (found on page) - Quantum physics explains the behavior of matter and energy at extremely small scales, including atom
+   KEEP (found on page) - The central difference is that classical physics generally describes physical quantities as continuo
+   KEEP (found on page) - A quantum system may be restricted to specific permitted energy levels.
+=== STAGE 5: SUMMARIZE S2 from its verified quotes ===
+  [summary written by llama3.2, running locally]
+  Summary: Classical physics describes physical quantities as continuous and objects as having definite properties, whereas quantum physics describes many physical processes in terms of discrete energy levels, probabilities, and outcomes. Quantum physics restricts systems to specific permitted energy levels, differing from classical physics' general description of objects with definite properties.
+
+=== STAGE 6: WRITE ANSWER FROM VERIFIED QUOTES ===
+  [answered by llama3.2]
+  Citation check FAILED on: Here is a short answer comparing classical physics with quantum physics:
+  [answered by llama3.2]
+  Citation check FAILED on: Here is the rewritten answer:
+
+=== STAGE 7: FINAL OUTPUT ===
+
+Question: Compare classical physics with quantum physics
+
+(No checked combined answer. Showing the verified evidence only.)
+
+SOURCES AND EVIDENCE:
+[S1] https://thelifesciencesmagazine.com/physics-vs-quantum-physics
+Summary (llama3.2, from the verified quotes only): Classical physics and quantum physics differ in their ability to describe the behavior of particles at the atomic and subatomic levels, with quantum physics emerging as the most accurate way to describe these behaviors by the mid-20th century.
+- "Quantum physics, or quantum mechanics, is the branch of physics that describes the strange and unpredictable behaviors of particles at the atomic and subatomic levels." [S1]
+- "These differences illustrate why Physics vs Quantum Physics is an important discussion in modern science." [S1]
+- "By the mid-20th century, quantum physics had emerged as the most accurate way to describe atomic and subatomic behavior, leading to technologies such as semiconductors, quantum computing, and MRI scans." [S1]
+
+[S2] https://www.sciencenewstoday.org/quantum-physics-vs-classical-physics-what-is-the-difference
+Summary (llama3.2, from the verified quotes only): Classical physics describes physical quantities as continuous and objects as having definite properties, whereas quantum physics describes many physical processes in terms of discrete energy levels, probabilities, and outcomes. Quantum physics restricts systems to specific permitted energy levels, differing from classical physics' general description of objects with definite properties.
+- "Quantum physics explains the behavior of matter and energy at extremely small scales, including atoms, electrons, and photons, the particles associated with light." [S2]
+- "The central difference is that classical physics generally describes physical quantities as continuous and objects as having definite properties, while quantum physics describes many physical processes in terms of discrete energy levels, probabilities, and outcomes that cannot always be predicted individually." [S2]
+- "A quantum system may be restricted to specific permitted energy levels." [S2]
+
+(question 1 took 261s)
+
+ALL QUESTIONS DONE
+Run started: 2026-12-22 16:04:23
+Saving log to: C:\Users\HP\OneDrive\Desktop\bootcamp_rag_langchain_agentic\tool_using_research_agent\run_3.txt
+Main models in order: ['llama3.2']
+Summary model: llama3.2 (local)
+
+######################################################################
+QUESTION 1 of 1: How SQL Injection is prevented
+Step limit: 3
+######################################################################
+
+--- DECIDE: asking the model what to do next (steps used 0/3) ---
+  [answered by llama3.2]
+MODEL CHOSE TOOL: web_search {"query":"SQL Injection prevention techniques"}
+
+[Step 1 of 3] running web_search
+=== STAGE 1: WEB SEARCH === query: SQL Injection prevention techniques
+  1. What are the prevention techniques for each type of SQL injection attack?
+     https://www.quora.com/What-are-the-prevention-techniques-for-each-type-of-SQL-injection-attack
+  2. What Is SQL Injection And How To Prevent Attacks | 2026
+     https://cyble.com/knowledge-hub/what-is-sql-injection
+  3. SQL Injection Prevention Techniques - GyanDesk
+     https://gyandesk.com?p=953
+  4. Insecure Use of SQL Queries | GuardRails
+     https://docs.guardrails.io/docs/vulnerabilities/java/insecure_use_of_sql_queries
+  5. SQL Injection Prevention: 7 Proven Techniques (2026) | Serverion
+     https://www.serverion.com/blog/sql-injection-7-prevention-techniques
+
+--- DECIDE: asking the model what to do next (steps used 1/3) ---
+  [answered by llama3.2]
+MODEL CHOSE: stop calling tools
+Model notes (unverified): Calling fetch_page on the url: https://gyandesk.com?p=953
+PYTHON CHOSE (model stopped early): fetch_page https://www.quora.com/What-are-the-prevention-techniques-for-each-type-of-SQL-injection-attack
+
+[Step 2 of 3] running fetch_page
+!!! TOOL FAILED (fetch_page): Client error '403 Forbidden' for url 'https://www.quora.com/What-are-the-prevention-techniques-for-each-type-of-SQL-injection-attack'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+    The failure is recorded and the agent will try another source.
+
+--- DECIDE: asking the model what to do next (steps used 2/3) ---
+  [answered by llama3.2]
+MODEL CHOSE TOOL: fetch_page {"url":"https://cyble.com/knowledge-hub/what-is-sql-injection"}
+
+[Step 3 of 3] running fetch_page
+!!! TOOL FAILED (fetch_page): Client error '403 Forbidden' for url 'https://cyble.com/knowledge-hub/what-is-sql-injection'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+    The failure is recorded and the agent will try another source.
+
+--- DECIDE: asking the model what to do next (steps used 3/3) ---
+  [answered by llama3.2]
+MODEL CHOSE TOOL: fetch_page {"url":"https://gyandesk.com?p=953"}
+
+------------------------------------------------------------
+RESEARCH DONE: 0 page(s) read, 3/3 steps used
+(the step limit was reached)
+
+=== STAGE 6: no verified evidence ===
+
+Insufficient evidence to answer this question.
+
+(question 1 took 35s)
+
+ALL QUESTIONS DONE
+Run started: 2026-12-22 16:22:49
+Saving log to: C:\Users\HP\OneDrive\Desktop\bootcamp_rag_langchain_agentic\tool_using_research_agent\run_3.txt
+Main models in order: ['llama3.2']
+Summary model: llama3.2 (local)
+
+######################################################################
+QUESTION 1 of 1: How SQL Injection is prevented
+Step limit: 3
+######################################################################
+
+--- DECIDE: asking the model what to do next (steps used 0/3) ---
+  [answered by llama3.2]
+MODEL CHOSE TOOL: web_search {"query":"SQL Injection prevention techniques"}
+
+[Step 1 of 3] running web_search
+=== STAGE 1: WEB SEARCH === query: SQL Injection prevention techniques
+  1. What are the prevention techniques for each type of SQL injection attack?
+     https://www.quora.com/What-are-the-prevention-techniques-for-each-type-of-SQL-injection-attack
+  2. What Is SQL Injection And How To Prevent Attacks | 2026
+     https://cyble.com/knowledge-hub/what-is-sql-injection
+  3. SQL Injection Prevention Techniques - GyanDesk
+     https://gyandesk.com?p=953
+  4. Insecure Use of SQL Queries | GuardRails
+     https://docs.guardrails.io/docs/vulnerabilities/java/insecure_use_of_sql_queries
+  5. SQL Injection Prevention: 7 Proven Techniques (2026) | Serverion
+     https://www.serverion.com/blog/sql-injection-7-prevention-techniques
+
+--- DECIDE: asking the model what to do next (steps used 1/3) ---
+  [answered by llama3.2]
+MODEL CHOSE: stop calling tools
+Model notes (unverified): Calling fetch_page on the url: https://gyandesk.com?p=953
+PYTHON CHOSE (model stopped early): fetch_page https://www.quora.com/What-are-the-prevention-techniques-for-each-type-of-SQL-injection-attack
+
+[Step 2 of 3] running fetch_page
+!!! TOOL FAILED (fetch_page): Client error '403 Forbidden' for url 'https://www.quora.com/What-are-the-prevention-techniques-for-each-type-of-SQL-injection-attack'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+    The failure is recorded and the agent will try another source.
+
+--- DECIDE: asking the model what to do next (steps used 2/3) ---
+  [answered by llama3.2]
+MODEL CHOSE TOOL: fetch_page {"url":"https://cyble.com/knowledge-hub/what-is-sql-injection"}
+
+[Step 3 of 3] running fetch_page
+!!! TOOL FAILED (fetch_page): Client error '403 Forbidden' for url 'https://cyble.com/knowledge-hub/what-is-sql-injection'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+    The failure is recorded and the agent will try another source.
+
+--- DECIDE: asking the model what to do next (steps used 3/3) ---
+  [answered by llama3.2]
+MODEL CHOSE TOOL: fetch_page {"url":"https://gyandesk.com?p=953"}
+
+------------------------------------------------------------
+RESEARCH DONE: 0 page(s) read, 3/3 steps used
+(the step limit was reached)
+
+=== STAGE 6: no verified evidence ===
+
+Insufficient evidence to answer this question.
+
+(question 1 took 84s)
+
+ALL QUESTIONS DONE

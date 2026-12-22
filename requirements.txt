@@ -1,0 +1,7 @@
+tavily-python
+httpx
+beautifulsoup4
+python-dotenv
+openai
+langgraph
+pytest
